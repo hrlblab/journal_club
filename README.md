@@ -10,6 +10,9 @@ Agenda
 
 |Date|Speaker|Paper|Remark|
 |---|:---:|---|---|
+|2026.10.02|Junchao Zhu  <br>  （LLM）  |[《Context Language Models》 (ICLR 2027）](https://openreview.net/forum?id=U1ObEVC4A7)
+|2026.10.02|Junchao Zhu  <br>  （LLM）  |[《AI Reviews Are Biased Towards the Appendix》 (ArXiv）](https://arxiv.org/abs/2611.17811)
+|2026.10.02|Junchao Zhu  <br>  （Efficient MLLM）  |[《See the Forest for the Trees: Loosely Speculative Decoding via Visual-Semantic Guidance for Efficient Inference of Video LLMs》 (ACL 2026）](https://arxiv.org/abs/2604.05650)
 |2026.11.13|Zhengyi Lu    <br>  （Amodal Segmentation）  |[《Amodal Instance Segmentation with IRAIS Dataset for Sim-to-Real Transfer》(ICML 2026）](https://openreview.net/forum?id=J4XPu4PfxP) 
 |2026.11.13|Zhengyi Lu    <br>  （3D Reconstruction）  |[《WorldMirror: Universal 3D World Reconstruction with Any-Prior Prompting》 (ICML 2026）](https://openreview.net/forum?id=HFNJOpXHfm)  
 |2026.11.135|Zhengyi Lu    <br>  （Multimodal Reasoning）  |[《Bad Seeing or Bad Thinking? Rewarding Perception for Multimodal Reasoning》 ](https://openreview.net/forum?id=duzdftKtUA)
