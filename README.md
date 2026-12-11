@@ -10,6 +10,9 @@ Agenda
 
 |Date|Speaker|Paper|Remark|
 |---|:---:|---|---|
+|2026.12.11|Yiming Zhong  <br>  （Multimodal Alignment）  |[《The Platonic Representation Hypothesis》 (ICML 2024）](https://arxiv.org/abs/2405.07987)
+|2026.12.11|Yiming Zhong  <br>  （Multimodal Alignment）  |[《Shared Geometry As A Rosetta Stone: Cross-Modal Alignment Without Paired Data》 (ArXiv）](https://arxiv.org/abs/2610.09411)
+|2026.12.11|Yiming Zhong  <br>  （Multimodal Alignment）  |[《Revisiting the Platonic Representation Hypothesis: An Aristotelian View》 (ICML 2026）](https://arxiv.org/abs/2602.14486)
 |2026.12.04|Junchao Zhu  <br>  （Agent Memory）  |[《Context Language Models》 (ICLR 2027）](https://openreview.net/forum?id=U1ObEVC4A7)
 |2026.12.04|Junchao Zhu  <br>  （LLM）  |[《AI Reviews Are Biased Towards the Appendix》 (ArXiv）](https://arxiv.org/abs/2611.17811)
 |2026.12.04|Junchao Zhu  <br>  （Efficient MLLM）  |[《See the Forest for the Trees: Loosely Speculative Decoding via Visual-Semantic Guidance for Efficient Inference of Video LLMs》 (ACL 2026）](https://arxiv.org/abs/2604.05650)
