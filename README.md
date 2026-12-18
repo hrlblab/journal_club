@@ -10,6 +10,9 @@ Agenda
 
 |Date|Speaker|Paper|Remark|
 |---|:---:|---|---|
+|2026.12.18|Aaron Li  <br>  （Thermal Imaging）  |[《3M-TI: High-Quality Mobile Thermal Imaging via Calibration-free Multi-Camera Cross-Modal Diffusion》 (CVPR 2026）](https://arxiv.org/abs/2511.19117)
+|2026.12.18|Aaron Li  <br>  （Thermal Imaging）  |[《An Intelligent Multi-Emissivity Infrared Temperature Correction Method for Substation Equipment Based on Semantic Segmentation》(2026) ](https://www.mdpi.com/1424-8220/26/15/4754)
+|2026.12.18|Aaron Li  <br>  （Thermal Imaging）  |[《DIRT-SR38: A Real Paired Cross-Sensor Thermal Sequence Dataset for Super-Resolution in Clinical Dynamic Infrared Thermography》 (CVPR 2026 Workshop）](https://openaccess.thecvf.com/content/CVPR2026W/PBVS/papers/Clarys_DIRT-SR38_A_Real_Paired_Cross-Sensor_Thermal_Sequence_Dataset_for_Super-Resolution_CVPRW_2026_paper.pdf)
 |2026.12.11|Yiming Zhong  <br>  （Multimodal Alignment）  |[《The Platonic Representation Hypothesis》 (ICML 2024）](https://arxiv.org/abs/2405.07987)
 |2026.12.11|Yiming Zhong  <br>  （Multimodal Alignment）  |[《Shared Geometry As A Rosetta Stone: Cross-Modal Alignment Without Paired Data》 (ICLR 2027）](https://openreview.net/forum?id=guKIzN8LaX)
 |2026.12.11|Yiming Zhong  <br>  （Multimodal Alignment）  |[《Revisiting the Platonic Representation Hypothesis: An Aristotelian View》 (ICML 2026）](https://arxiv.org/abs/2602.14486)
